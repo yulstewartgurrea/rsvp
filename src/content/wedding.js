@@ -64,7 +64,7 @@ export const wedding = {
       { name: 'Blush Pink', hex: '#E1C1B6' },
       { name: 'Dusty Rose', hex: '#C58A8A' },
       { name: 'Cream', hex: '#E8DAC7' },
-      { name: 'Soft Beige', hex: '#D9C9B6' },
+      { name: 'Butter Yellow', hex: '#FFF9DB' },
     ],
     colorsNote: 'Guests may choose any of these colors.',
   },
