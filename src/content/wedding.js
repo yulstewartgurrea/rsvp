@@ -55,7 +55,7 @@ export const wedding = {
     },
     guests: {
       title: 'For Guests',
-      men: { title: 'For men', note: 'Grey suit, polo, or a long-sleeve shirt' },
+      men: { title: 'For men', note: 'Grey or cream suit, polo, or a long-sleeve shirt' },
       women: { title: 'For women', note: 'Long or midi formal dress' },
       note: 'Guests may wear any of the wedding palette colors below.',
     },
