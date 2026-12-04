@@ -132,5 +132,17 @@ export const wedding = {
     closesAt: '2027-02-01T00:00:00+08:00',
   },
 
+  // Just after the RSVP. `banks` are the QR codes to send a gift to (InstaPay), in
+  // public/images/bank.
+  gifts: {
+    title: 'A Note on Gifts',
+    note: 'Your presence on our special day is the greatest gift of all. Should you wish to honor us with a gift, a monetary contribution toward our new life together would be warmly appreciated.',
+    banks: [
+      { name: 'BDO', image: '/images/bank/bdo.jpg' },
+      { name: 'UnionBank', image: '/images/bank/unionbank.jpg' },
+    ],
+    banksNote: 'Scan with your banking app, or tap a code to save it.',
+  },
+
   thankYou: 'We can’t wait to celebrate with you!',
 }

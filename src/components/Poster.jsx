@@ -3,6 +3,7 @@
 // (as a `preview`, which leaves out the page's ids and can't be used), so the two match exactly.
 import Countdown from '../sections/Countdown'
 import DressCode from '../sections/DressCode'
+import Gifts from '../sections/Gifts'
 import Hero from '../sections/Hero'
 import PlusOne from '../sections/PlusOne'
 import Rsvp from '../sections/Rsvp'
@@ -35,6 +36,8 @@ export default function Poster({ preview = false, wordsRef, restRef, wordsHidden
         <PlusOne id={id('plus-one')} />
         <Divider />
         <Rsvp id={id('rsvp')} onRsvp={onRsvp} />
+        <Divider />
+        <Gifts id={id('gifts')} />
         <Divider />
         <ThankYou />
       </div>

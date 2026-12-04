@@ -11,6 +11,7 @@ const LINKS = [
   { href: '#dress-code', label: 'Dress Code' },
   { href: '#stay', label: 'Where to Stay' },
   { href: '#rsvp', label: 'RSVP' },
+  { href: '#gifts', label: 'Gifts' },
 ]
 
 // Every guest shares one account, so only end this browser's session.
@@ -39,11 +40,11 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:h-20 sm:px-6">
-        <a href="#home" onClick={close} className="font-script text-3xl">
+        <a href="#home" onClick={close} className="shrink-0 font-script text-3xl whitespace-nowrap">
           {wedding.coupleNames}
         </a>
 
-        <div className="hidden items-center gap-8 text-xs font-medium tracking-[0.16em] whitespace-nowrap uppercase lg:flex">
+        <div className="hidden items-center gap-6 text-xs font-medium tracking-[0.16em] whitespace-nowrap uppercase lg:flex xl:gap-8">
           {LINKS.map((link) => (
             <a key={link.href} href={link.href} className="transition-colors hover:text-gold">
               {link.label}

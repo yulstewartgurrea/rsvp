@@ -1,7 +1,8 @@
 // What every part of the invitation page is made of: its headings, the small ornament between the
-// parts, a drawing and words either side of a fine rule, and outlined buttons. Sizes are in cqw, so
-// they keep the poster's proportions at any width, but never get too small to read.
-import { Ornament } from './Botanicals'
+// parts, a drawing and words either side of a fine rule, outlined buttons, and short notes under an
+// icon. Sizes are in cqw, so they keep the poster's proportions at any width, but never get too small
+// to read.
+import { Fan, Ornament } from './Botanicals'
 import { ExternalIcon } from './Icons'
 
 // Capitals take level (lining) figures, so dates sit on the line with them.
@@ -74,5 +75,26 @@ export function OutlineButton({ href, onClick, children }) {
     <button type="button" onClick={onClick} className={className}>
       {content}
     </button>
+  )
+}
+
+// A part of the page that is a short note, after the user's plus-one design: its `icon` in a soft
+// round badge (as on The Day), its title in large italics, a small fan of baby's breath between two
+// fine lines, the note, and anything else (`children`) below it.
+export function NotePart({ id, icon: Icon, title, note, children }) {
+  return (
+    <section id={id} className="flex scroll-mt-16 flex-col items-center px-[8cqw] text-center sm:scroll-mt-20">
+      <span className="flex size-[max(4.25rem,18cqw)] items-center justify-center rounded-full border border-[#e6d3c3] bg-[#f3e8de]">
+        <Icon className="size-[56%] text-cocoa" strokeWidth={1.05} />
+      </span>
+      <h2 className="mt-[max(1rem,4.5cqw)] text-[max(1.6rem,7cqw)] leading-tight font-medium italic">{title}</h2>
+      <div aria-hidden="true" className="mt-[max(0.6rem,2.5cqw)] flex items-center gap-[3cqw]">
+        <span className="h-px w-[13cqw] bg-gold/60" />
+        <Fan className="h-auto w-[15cqw]" />
+        <span className="h-px w-[13cqw] bg-gold/60" />
+      </div>
+      <p className="mt-[max(0.9rem,4cqw)] max-w-[76cqw] text-[max(1rem,3.5cqw)] leading-relaxed tracking-[0.02em] text-balance">{note}</p>
+      {children}
+    </section>
   )
 }

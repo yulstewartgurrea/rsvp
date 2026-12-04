@@ -156,6 +156,17 @@ export function BedIcon(props) {
   )
 }
 
+// For the note on gifts: a present, tied with a bow.
+export function GiftIcon(props) {
+  return (
+    <Icon {...props}>
+      <rect x="3" y="8.5" width="18" height="4.5" rx="1" />
+      <path d="M4.5 13v7.5h15V13M12 8.5v12" />
+      <path d="M12 8.5C10.8 5.4 7.6 3.6 6.4 5.2 5.3 6.8 8 8.5 12 8.5zM12 8.5c1.2-3.1 4.4-4.9 5.6-3.3 1.1 1.6-1.6 3.3-5.6 3.3z" />
+    </Icon>
+  )
+}
+
 // For the phone number of the places to stay: a handset.
 export function PhoneIcon(props) {
   return (
