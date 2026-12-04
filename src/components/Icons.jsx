@@ -156,6 +156,15 @@ export function BedIcon(props) {
   )
 }
 
+// For the phone number of the places to stay: a handset.
+export function PhoneIcon(props) {
+  return (
+    <Icon {...props}>
+      <path d="M5.5 3.5h3l1.5 4-2 1.2a10.5 10.5 0 0 0 7.3 7.3l1.2-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3.5 5.5a2 2 0 0 1 2-2z" />
+    </Icon>
+  )
+}
+
 export function MusicIcon(props) {
   return (
     <Icon {...props}>

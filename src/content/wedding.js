@@ -69,31 +69,44 @@ export const wedding = {
     colorsNote: 'Guests may choose any of these colors.',
   },
 
-  // A few places to stay near the venue, then a note for guests. Each place's drawing is
-  // public/images/stay/<id>.webp. `url` is where its button leads: for now, the place on Google Maps.
+  // Places to stay near the venue, in groups, then a note for guests. Each place's drawing is
+  // public/images/stay/<id>.webp, and `url` is where its button leads: for now, the place on Google
+  // Maps. A group's `note` comes before it; places that share a front desk have its `phone` (a
+  // Philippine mobile number) and what to tell it when `booking`.
   stay: {
     note: 'For your convenience, here are a few nearby accommodations in Dahilayan:',
-    places: [
+    groups: [
       {
-        id: 'pinegrove',
-        name: 'Pinegrove Mountain Lodge',
-        note: 'A cozy mountain lodge with rooms for couples, families, and groups.',
-        button: 'View rooms',
-        url: 'https://maps.google.com/?q=Pinegrove+Mountain+Lodge+Dahilayan+Manolo+Fortich+Bukidnon',
+        places: [
+          {
+            id: 'pinegrove',
+            name: 'Pinegrove Mountain Lodge',
+            note: 'A cozy mountain lodge with rooms for couples, families, and groups.',
+            button: 'View rooms',
+            url: 'https://maps.google.com/?q=Pinegrove+Mountain+Lodge+Dahilayan+Manolo+Fortich+Bukidnon',
+          },
+          {
+            id: 'alpine-village',
+            name: 'Dahilayan Alpine Village',
+            note: 'Swiss-inspired cabins in the cool Dahilayan mountains.',
+            button: 'Contact property',
+            url: 'https://maps.google.com/?q=Dahilayan+Alpine+Village+Manolo+Fortich+Bukidnon',
+          },
+        ],
+        phone: '0917 622 3204',
+        booking: 'When making your reservation, please let the front desk know that you are attending the Gurrea–Operio Wedding on May 16, 2027.',
       },
       {
-        id: 'forest-park',
-        name: 'Dahilayan Forest Park Resort',
-        note: 'Relaxing mountain rooms, dining, and family activities.',
-        button: 'Book a stay',
-        url: 'https://maps.google.com/?q=Dahilayan+Forest+Park+Resort+Bukidnon',
-      },
-      {
-        id: 'alpine-village',
-        name: 'Dahilayan Alpine Village',
-        note: 'Swiss-inspired cabins in the cool Dahilayan mountains.',
-        button: 'Contact property',
-        url: 'https://maps.google.com/?q=Dahilayan+Alpine+Village+Manolo+Fortich+Bukidnon',
+        note: 'A separate accommodation, also in Dahilayan:',
+        places: [
+          {
+            id: 'forest-park',
+            name: 'Dahilayan Forest Park Resort',
+            note: 'Relaxing mountain rooms, dining, and family activities.',
+            button: 'Book a stay',
+            url: 'https://maps.google.com/?q=Dahilayan+Forest+Park+Resort+Bukidnon',
+          },
+        ],
       },
     ],
     guestNote: {
@@ -101,7 +114,6 @@ export const wedding = {
       intro: 'For those traveling to celebrate with us, we have shared a few nearby accommodation options for your convenience.',
       // On a ribbon, with a bed beside it.
       ask: 'We kindly ask our guests to arrange and cover their own accommodations.',
-      booking: 'When making your reservation, please let the front desk know that you are attending the Gurrea–Operio Wedding on May 16, 2027.',
       thanks: 'We truly appreciate you making the journey to celebrate with us and look forward to sharing this special day with you!',
     },
   },
